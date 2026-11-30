@@ -38,7 +38,7 @@ function App() {
 
   return (
     <div>
-      <h1>光センサーモニター</h1>
+      <h1>教室の明るさモニター</h1>
 
       <button onClick={getData}>データ更新</button>
 
